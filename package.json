@@ -1,0 +1,28 @@
+{
+  "name": "aoc",
+  "version": "1.0.0",
+  "description": "advent of code",
+  "type": "module",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Magda98/AOC.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Magda98/AOC/issues"
+  },
+  "homepage": "https://github.com/Magda98/AOC#readme",
+  "dependencies": {
+    "@types/lodash-es": "^4.17.12",
+    "effect": "^4.1.7",
+    "lodash-es": "^4.17.21",
+    "mathjs": "^15.1.0",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "prettier": "^3.7.3"
+  }
+}
