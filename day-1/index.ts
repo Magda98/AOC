@@ -68,7 +68,7 @@ const main = Effect.gen(function* () {
   return { part1, part2 };
 });
 
-main.pipe(
+const x = main.pipe(
   Effect.catch((error) => Effect.logError(error.message)),
   Effect.runPromise,
 );

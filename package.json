@@ -19,7 +19,7 @@
     "effect": "^4.1.7",
     "lodash-es": "^4.17.21",
     "mathjs": "^15.1.0",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
